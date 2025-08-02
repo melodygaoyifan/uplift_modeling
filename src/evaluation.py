@@ -26,6 +26,12 @@ def plot_qini_curve(y_true, treatment, uplift_scores_dict, figsize=(8, 6)):
     plt.legend()
     plt.grid(True)
     plt.tight_layout()
+
+    # 保存图像
+    output_dir = "reports/visualizations"
+    os.makedirs(output_dir, exist_ok=True)
+    plt.savefig(f"{output_dir}/qini_comparison.png")
+    
     plt.show()
 
 
