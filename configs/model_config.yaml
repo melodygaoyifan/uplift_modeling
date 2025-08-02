@@ -1,0 +1,25 @@
+# 配置文件：控制 uplift 建模流程
+
+# 数据路径（支持 CSV 本地路径）
+data_path: data/realistic_sample_data.csv
+
+# 选择用于策略模拟的 uplift 模型（必须与 uplift_models.py 中名称一致）
+# 可选值: "T-Learner", "X-Learner", "Uplift RF"
+model_to_simulate: X-Learner
+
+# 训练参数（如需扩展）
+train_params:
+  xgb_max_depth: 4
+  xgb_learning_rate: 0.1
+  urf_n_estimators: 100
+  urf_max_depth: 5
+
+# 策略模拟参数
+simulation:
+  max_coverage: 0.5     # 模拟最大投放覆盖率（50%）
+  step: 0.05            # 每步模拟增量（5%）
+
+# 输出路径（如需保存中间模型或结果）
+output:
+  save_model_path: outputs/xlearner_model.pkl
+  save_result_path: outputs/uplift_score.csv
