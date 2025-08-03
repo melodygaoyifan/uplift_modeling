@@ -27,7 +27,7 @@ def main(config_path="configs/model_config.yaml"):
 
     # Evaluate models
     log_message("Evaluating models")
-    evaluate_uplift(y, treatment, uplift_score_dict)
+    # evaluate_uplift(y, treatment, uplift_score_dict)
 
     # Simulate strategy
     log_message(f"Running strategy simulation for model: {model_name}")
