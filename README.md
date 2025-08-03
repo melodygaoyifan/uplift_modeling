@@ -41,27 +41,30 @@ uplift_ads_roi_project/
 
 ## 创建虚拟环境并安装依赖（Windows Powershell为例）
 
-1. 首先进入项目目录
+1. 打开Vscode， 打开Terminal， 默认选择Powershell，克隆项目到本地
+```bash
+git clone https://github.com/oag-career/uplift_ads_roi_project.git
+```
+
+2. 进入项目目录
 ```bash
 cd uplift_ads_roi_project
 ```
 
-2. 使用 venv 创建虚拟环境：
+3. 使用 venv 创建虚拟环境：
 ```bash
 python venv -m uplift-env
 ```
 
-3. 激活虚拟环境
+4. 激活虚拟环境
 ```bash
 .\uplift-env\Scripts\Activate.ps1   
 ```
 
-4. 安装依赖包
+5. 安装依赖包
 ```bash
 pip install -r requirements.txt
 ```
-
-注意：部分模型依赖 causalml，需要安装 xgboost, scikit-learn, lightgbm, matplotlib 等库。
 
 ## 使用方法
 
