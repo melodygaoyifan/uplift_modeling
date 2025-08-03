@@ -39,10 +39,24 @@ uplift_ads_roi_project/
 └── README.md
 ```
 
-## 安装依赖
+## 创建虚拟环境并安装依赖（Windows Powershell为例）
 
-建议使用 conda 或 venv 虚拟环境：
+1. 首先进入项目目录
+```bash
+cd uplift_ads_roi_project
+```
 
+2. 使用 venv 创建虚拟环境：
+```bash
+python venv -m uplift-env
+```
+
+3. 激活虚拟环境
+```bash
+.\uplift-env\Scripts\Activate.ps1   
+```
+
+4. 安装依赖包
 ```bash
 pip install -r requirements.txt
 ```
