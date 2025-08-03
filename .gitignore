@@ -1,0 +1,72 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environment
+uplift-env/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+
+# Data files
+data/
+*.csv
+*.tsv
+*.parquet
+*.json
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Environment files
+.env
+*.env
+
+# Python egg files
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# Cache files
+*.cache
+*.mypy_cache/
+*.pytest_cache/
+*.coverage
+
+# Matplotlib and Seaborn cache
+.matplotlib/
+.seaborn/
+
+# CausalML cache
+*.causalml/
+
+# Ignore compiled files
+*.o
+*.out
+*.class
+
+# Ignore requirements lock files (if not needed)
+pip-lock.txt
+poetry.lock

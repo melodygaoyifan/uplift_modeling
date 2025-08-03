@@ -25,7 +25,7 @@ def preprocess_data(df):
     cat_cols = X.select_dtypes(include="object").columns.tolist()
     num_cols = X.select_dtypes(include=["int", "float", "bool"]).columns.tolist()
 
-    ohe = OneHotEncoder(handle_unknown="ignore", sparse=False)
+    ohe = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
     X_cat = ohe.fit_transform(X[cat_cols])
     X_cat_df = pd.DataFrame(X_cat, columns=ohe.get_feature_names_out(cat_cols))
 
