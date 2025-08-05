@@ -59,6 +59,6 @@ def load_config(path):
     """
     if not os.path.exists(path):
         raise FileNotFoundError(f"配置文件不存在: {path}")
-    with open(path, "r") as f:
+    with open(path, "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
     return config
